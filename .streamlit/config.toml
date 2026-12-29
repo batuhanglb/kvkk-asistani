@@ -1,0 +1,13 @@
+[theme]
+base="light"
+primaryColor="#08765e"
+backgroundColor="#f7f9f8"
+secondaryBackgroundColor="#edf3f0"
+textColor="#172e2d"
+font="sans serif"
+[server]
+address="127.0.0.1"
+headless=true
+fileWatcherType="none"
+[browser]
+gatherUsageStats=false

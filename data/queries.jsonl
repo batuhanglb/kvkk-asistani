@@ -1,0 +1,36 @@
+{"query_id":"S01","text":"Rıza beyanının geçerli olmasının ölçütleri nelerdir?","category":"synonym","split":"dev","target":"Madde 3"}
+{"query_id":"S02","text":"Hassas bilgiler hangi hallerde işlenebilir?","category":"synonym","split":"dev","target":"Madde 6"}
+{"query_id":"S03","text":"Bilgilerimi sistemden kaldırsınlar istiyorum, hangi koşullarda silinir?","category":"synonym","split":"dev","target":"Madde 7"}
+{"query_id":"S04","text":"Kurumun şikâyetimi inceleme süreci nasıl işler?","category":"synonym","split":"dev","target":"Madde 15"}
+{"query_id":"S05","text":"Bilgilerimin başka kişilere iletilmesi ne zaman mümkün?","category":"synonym","split":"test","target":"Madde 8"}
+{"query_id":"S06","text":"KVKK kapsamında beni bilgilendirirken neler anlatılmalı?","category":"synonym","split":"test","target":"Madde 10"}
+{"query_id":"S07","text":"Hatalı kaydedilen bilgilerimin düzeltilmesini isteyebilir miyim?","category":"synonym","split":"test","target":"Madde 11"}
+{"query_id":"S08","text":"Bilgilerim sızarsa şirket bunu kime haber vermeli?","category":"synonym","split":"test","target":"Madde 12"}
+{"query_id":"S09","text":"Firmaya yaptığım müracaata kaç günde yanıt gelmeli?","category":"synonym","split":"test","target":"Madde 13"}
+{"query_id":"S10","text":"Şirket yanıt vermezse ne zamana kadar şikâyet edebilirim?","category":"synonym","split":"test","target":"Madde 14"}
+{"query_id":"S11","text":"VERBİS kaydı hangi bilgileri içerir?","category":"synonym","split":"test","target":"Madde 16"}
+{"query_id":"S12","text":"Bilgilerimi yabancı bir ülkeye göndermek için hangi güvenceler gerekir?","category":"synonym","split":"test","target":"Madde 9"}
+{"query_id":"S13","text":"Müşteri kayıtlarını sonsuza dek tutabilir miyiz?","category":"no_overlap","split":"dev","target":"Madde 4"}
+{"query_id":"S14","text":"Dosyamdaki izleri tamamen sildirmeden kimliğimi gizleyebilirler mi?","category":"no_overlap","split":"dev","target":"Madde 7"}
+{"query_id":"S15","text":"Şirket dilekçemi ne zamana dek yanıtlamalı?","category":"no_overlap","split":"dev","target":"Madde 13"}
+{"query_id":"S16","text":"Müşteri listesini çaldırdık, kimi haberdar edelim?","category":"no_overlap","split":"dev","target":"Madde 12"}
+{"query_id":"S17","text":"Pasaport fotokopim başka firmalara gönderilebilir mi?","category":"no_overlap","split":"test","target":"Madde 8"}
+{"query_id":"S18","text":"Bulut sunucumuz Almanya’da, müşteri listesini oraya yükleyebilir miyiz?","category":"no_overlap","split":"test","target":"Madde 9"}
+{"query_id":"S19","text":"Parmak izim hassas mıdır?","category":"no_overlap","split":"test","target":"Madde 6"}
+{"query_id":"S20","text":"Form doldururken şirket bana neleri anlatmalı?","category":"no_overlap","split":"test","target":"Madde 10"}
+{"query_id":"S21","text":"Kredi isteğimi algoritma reddetti, karşı çıkabilir miyim?","category":"no_overlap","split":"test","target":"Madde 11"}
+{"query_id":"S22","text":"Firma dilekçemi cevapsız bıraktı, üst makama gitmek için kaç haftam var?","category":"no_overlap","split":"test","target":"Madde 14"}
+{"query_id":"S23","text":"VERBİS kaydında neleri beyan edeceğiz?","category":"no_overlap","split":"test","target":"Madde 16"}
+{"query_id":"S24","text":"Evdeki fotoğraf albümüm de kapsama girer mi?","category":"no_overlap","split":"test","target":"Madde 28"}
+{"query_id":"S25","text":"Açık rıza tanımı nedir?","category":"direct","split":"dev","target":"Madde 3"}
+{"query_id":"S26","text":"Kişisel verilerin işlenmesinde genel ilkeler nelerdir?","category":"direct","split":"dev","target":"Madde 4"}
+{"query_id":"S27","text":"Veri sorumlusuna başvuru nasıl yapılır?","category":"direct","split":"dev","target":"Madde 13"}
+{"query_id":"S28","text":"Kişisel verilerin silinmesi, yok edilmesi veya anonim hale getirilmesi hangi şartlarda gerçekleşir?","category":"direct","split":"dev","target":"Madde 7"}
+{"query_id":"S29","text":"Kişisel verilerin işlenme şartları nelerdir?","category":"direct","split":"test","target":"Madde 5"}
+{"query_id":"S30","text":"Özel nitelikli kişisel verilerin işlenme şartları nelerdir?","category":"direct","split":"test","target":"Madde 6"}
+{"query_id":"S31","text":"Kişisel verilerin yurt dışına aktarılmasında yeterlilik kararı nasıl verilir?","category":"direct","split":"test","target":"Madde 9"}
+{"query_id":"S32","text":"Veri sorumlusunun aydınlatma yükümlülüğü nedir?","category":"direct","split":"test","target":"Madde 10"}
+{"query_id":"S33","text":"İlgili kişinin hakları nelerdir?","category":"direct","split":"test","target":"Madde 11"}
+{"query_id":"S34","text":"Veri güvenliğine ilişkin yükümlülükler nelerdir?","category":"direct","split":"test","target":"Madde 12"}
+{"query_id":"S35","text":"Kurula şikâyet süresi nedir?","category":"direct","split":"test","target":"Madde 14"}
+{"query_id":"S36","text":"Veri Sorumluları Siciline kayıt zorunluluğu nedir?","category":"direct","split":"test","target":"Madde 16"}

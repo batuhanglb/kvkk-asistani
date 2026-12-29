@@ -2,7 +2,6 @@
 
 **Proje 4.1 · Hibrit arama ve RAG entegrasyonu**
 
-Görev Dağılımı
 
 KVKK Asistanı, Türkçe bir soruyla ilgili kanun maddelerini, Kurul kararlarını ve rehberleri bulur. BM25 ile kelime eşleşmesini, E5 ve FAISS ile anlam benzerliğini birlikte kullanır. Yerel Qwen modeli, bulunan metinlere numaralı atıflar veren bir yanıt hazırlar.
 
